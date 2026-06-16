@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
@@ -7,9 +7,9 @@
       content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
     />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>Mesto</title>
+    <title>Mesto Russia</title>
     
-    <script type="module" crossorigin src="./assets/index-79be5371.js"></script>
+    <script type="module" crossorigin src="./assets/index-524ee141.js"></script>
     <link rel="stylesheet" href="./assets/index-a30d8352.css">
   </head>
   <body class="page">
@@ -17,7 +17,7 @@
       <header class="header page__section">
         <img
           src="./assets/logo-4ab64560.svg"
-          alt="Логотип проекта место"
+          alt="Логотип проекта Mesto"
           class="logo header__logo"
         />
       </header>
@@ -25,11 +25,11 @@
         <section class="profile page__section">
           <div class="profile__image"></div>
           <div class="profile__info">
-            <h1 class="profile__title">Жак-Ив Кусто</h1>
-            <button class="profile__edit-button" type="button"></button>
-            <p class="profile__description">Исследователь океана</p>
+            <h1 class="profile__title"></h1>
+            <button class="profile__edit-button" type="button" aria-label="Редактировать профиль"></button>
+            <p class="profile__description"></p>
           </div>
-          <button class="profile__add-button" type="button"></button>
+          <button class="profile__add-button" type="button" aria-label="Добавить карточку"></button>
         </section>
         <section class="places page__section">
           <ul class="places__list"></ul>
@@ -39,9 +39,10 @@
         <p class="footer__copyright">© 2026 Mesto Russia</p>
       </footer>
 
+      <!-- Модальное окно редактирования профиля -->
       <div class="popup popup_type_edit">
         <div class="popup__content">
-          <button type="button" class="popup__close"></button>
+          <button type="button" class="popup__close" aria-label="Закрыть"></button>
           <h3 class="popup__title">Редактировать профиль</h3>
           <form class="popup__form" name="edit-profile" novalidate>
             <label class="popup__label">
@@ -65,7 +66,7 @@
                 name="user-description"
                 id="user-description"
                 class="popup__input popup__input_type_description"
-                placeholder="Занятие"
+                placeholder="О себе"
                 minlength="2"
                 maxlength="200"
                 required
@@ -83,9 +84,10 @@
         </div>
       </div>
 
+      <!-- Модальное окно добавления карточки -->
       <div class="popup popup_type_new-card">
         <div class="popup__content">
-          <button type="button" class="popup__close"></button>
+          <button type="button" class="popup__close" aria-label="Закрыть"></button>
           <h3 class="popup__title">Новое место</h3>
           <form class="popup__form" name="new-place" novalidate>
             <label class="popup__label">
@@ -128,7 +130,7 @@
       <!-- Модальное окно просмотра изображения -->
       <div class="popup popup_type_image">
         <div class="popup__content popup__content_content_image">
-          <button type="button" class="popup__close"></button>
+          <button type="button" class="popup__close" aria-label="Закрыть"></button>
           <img src="" alt="" class="popup__image" />
           <p class="popup__caption"></p>
         </div>
@@ -137,10 +139,12 @@
       <!-- Модальное окно удаления карточки -->
       <div class="popup popup_type_remove-card">
         <div class="popup__content">
-          <button type="button" class="popup__close"></button>
+          <button type="button" class="popup__close" aria-label="Закрыть"></button>
           <h3 class="popup__title">Вы уверены?</h3>
           <form class="popup__form" name="remove-card" novalidate>
-            <button type="submit" class="button popup__button">Да</button>
+            <button type="submit" class="button popup__button">
+              Да
+            </button>
           </form>
         </div>
       </div>
@@ -148,7 +152,7 @@
       <!-- Модальное окно обновления аватара -->
       <div class="popup popup_type_edit-avatar">
         <div class="popup__content">
-          <button type="button" class="popup__close"></button>
+          <button type="button" class="popup__close" aria-label="Закрыть"></button>
           <h3 class="popup__title">Обновить аватар</h3>
           <form class="popup__form" name="edit-avatar" novalidate>
             <label class="popup__label">
@@ -176,7 +180,7 @@
       <!-- Модальное окно информации о карточке -->
       <div class="popup popup_type_info">
         <div class="popup__content popup__content_content_info">
-          <button type="button" class="popup__close"></button>
+          <button type="button" class="popup__close" aria-label="Закрыть"></button>
           <h3 class="popup__title">Информация о карточке</h3>
           <dl class="popup__info"></dl>
           <h4 class="popup__text">Лайкнули:</h4>
@@ -192,29 +196,20 @@
       <li class="places__item card">
         <img class="card__image" src="" alt="" />
         <div class="card__control">
-          <button
-            type="button"
-            class="card__control-button card__control-button_type_info"
-          >
-            i
-          </button>
-          <button
-            type="button"
-            class="card__control-button card__control-button_type_delete"
-          >
-            🗑️
-          </button>
+          <button type="button" class="card__control-button card__control-button_type_info" aria-label="Информация о карточке">i</button>
+          <button type="button" class="card__control-button card__control-button_type_delete" aria-label="Удалить карточку">🗑️</button>
         </div>
         <div class="card__description">
           <h2 class="card__title"></h2>
           <div class="card__likes">
-            <button type="button" class="card__like-button"></button>
+            <button type="button" class="card__like-button" aria-label="Поставить лайк"></button>
             <p class="card__like-count">0</p>
           </div>
         </div>
       </li>
     </template>
 
+    <!-- Шаблон для информации о карточке -->
     <template id="popup-info-definition-template">
       <div class="popup__info-item">
         <dt class="popup__info-term"></dt>
@@ -222,6 +217,7 @@
       </div>
     </template>
 
+    <!-- Шаблон для элементов списка пользователей, лайкнувших карточку -->
     <template id="popup-info-user-preview-template">
       <li class="popup__list-item popup__list-item_type_badge"></li>
     </template>
